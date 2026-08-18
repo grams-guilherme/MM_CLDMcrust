@@ -1,0 +1,12 @@
+&nml_matterTotT0
+  set_muon     = "y",
+  set_neutrino = "n",
+  set_beta_nuc = "y",
+  set_beta_lep = "y"/
+
+choose eos with or without muons:
+  - with_muon: With muons
+  - no_muon: No muons
+  set_muon = "y"/"n"
+  set_neutrino = "n"/"y"
+

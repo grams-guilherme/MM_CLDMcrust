@@ -1,0 +1,12 @@
+&nml_matterBarT0All
+  mf_model = "MM_",
+  pair_model = "no_"/
+
+choose the type of model you consider, for instance
+  - FFG: Free Fermi Gas
+  - MEM:  metamodel
+  - Heb: Hebeler
+  - SKY: Skyrme
+  - QYC: quarkyonic, considering also the parameters from the MM for the nucleonic term.
+
+

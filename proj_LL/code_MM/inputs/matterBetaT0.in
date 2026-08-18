@@ -1,0 +1,10 @@
+&nml_matterBetaT0
+  set_beta_muon     = "with_muon",
+  set_beta_neutrino = "no_neutrino"/
+
+choose beta equilibrium with or without muons:
+  - with_muon: With muons
+  - no_muon: No muons
+  set_beta_muon = "with_muon"/
+  set_beta_muon = "no_muon"/
+

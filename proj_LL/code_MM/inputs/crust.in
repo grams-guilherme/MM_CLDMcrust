@@ -1,0 +1,19 @@
+&nml_finiteSize
+  model  = "FS4",
+  fit    = "Etot",
+  solve  = "yes",
+  force  = "SLy4"/
+
+&nml_crust
+  flag_dofixedZ = 0,	
+  flag_doCrust  = 1,	
+  init_Acl = 60.0,
+  init_ncl = 0.167,
+  init_Ye  = 0.4,
+  init_ng  = 0.0/
+
+&nml_output
+  LORENE  = "n",
+  OMNI    = "n",
+  COMPOSE = "y",
+  TOV     = "y"/  

@@ -1,0 +1,19 @@
+&eos
+  eosfname  = "../EOS/tov/MMNR-EOS-BSK16-FS4-ETOT.dat", 
+  eosform= "tov"/   ! "lorene"->lor,"omni"->omn,"tov","own"
+&todo
+  eqdif  = "radius", ! "radius"
+  method = "MEuler", ! "MEuler"
+  domi  = "y",  !"y": compute moment of inertia, "n": no
+  dotd  = "y"/  !"y": compute tidal deformability, "n": no
+&radius
+  dradmax    = 1.d-1,    ! minimal step of the radial integration in units of CST_rshsol
+  dradmin    = 3.d-4,    ! minimal step of the radial integration in units of CST_rshsol
+  brad       = 30.d5/    ! Box radius in cm (30d5 = 30 km)
+&loopden
+  nbc        = 0,        ! central baryon-density in fm-3 (if 0, then loop over the central density)
+  nbexit     = 2.0,      ! Do TOV only if density > nbexit * nsat
+  pressMin   = 1.d10/    ! Pressure to define the radius, in dyn/cm2   
+&rot
+  aom0       = 1.d-8/    ! Starting angular momentum for the calculation of the moment of inertia
+

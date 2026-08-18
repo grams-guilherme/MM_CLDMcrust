@@ -1,0 +1,8 @@
+&nml_finiteSize
+  model  = "FS4",
+  fit    = "Ett",
+  solve  = "y",
+  eCLDM  = "n",
+  force  = "SLy4"/  
+  
+  

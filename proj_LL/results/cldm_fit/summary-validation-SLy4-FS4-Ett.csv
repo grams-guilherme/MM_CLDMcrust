@@ -1,0 +1,2 @@
+model,label,fs_model,fit,status,nData,dE_MeV,dE2A_MeV,Ccoul,Csurf_sat,Csurf_sym,Ccurv_sat,Cbeta,Cpair,Cpair_sym,Cwig,Esat,nsat,Ksat,Qsat,Zsat,Esym,Lsym,Ksym,Qsym,Zsym,ms,dm,Esym4,Lsym4,Ksym4,Qsym4,Zsym4,bsat,bsym
+SLy4,SLy4 (MM refit up to 8 nsat) - reference / validation case,FS4,Ett,ok,3370,2.72334,0.04601,0.96836,1.03254,1.25627,1.10022,0.97863,1.0,1.0,1.0,-15.97,0.1595,229.9,-145.1,-671.0,32.01,45.99,-119.6,252.0,-410.0,0.69,-0.19,0.0,0.0,0.0,0.0,0.0,1.48,0.01
