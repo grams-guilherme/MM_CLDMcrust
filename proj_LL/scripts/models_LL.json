@@ -48,6 +48,14 @@
       "ms": 0.69, "dm": -0.19,
       "Esym4": 0.0, "Lsym4": 0.0, "Ksym4": 0.0, "Qsym4": 0.0, "Zsym4": 0.0,
       "bsat": 1.48, "bsym": 0.01
+    },
+    "SLy5": {
+      "label": "SLy5 (MM refit up to 10 nsat) - reference / validation case",
+      "Esat": -15.98, "nsat": 0.1604, "Ksat": 230.0, "Qsat": -104.0, "Zsat": -749.0,
+      "Esym": 32.03, "Lsym": 48.28, "Ksym": -112.4, "Qsym": 194.0, "Zsym": -326.0,
+      "ms": 0.70, "dm": -0.18,
+      "Esym4": 0.0, "Lsym4": 0.0, "Ksym4": 0.0, "Qsym4": 0.0, "Zsym4": 0.0,
+      "bsat": 1.26, "bsym": -0.01
     }
   }
 }

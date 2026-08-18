@@ -630,8 +630,7 @@ contains
     ! -------------------------------------
     !
     write(22,*)
-    write(22,*)"# SLY5_MM(GMSR) EOS. Reference paper: G.Grams, J.Margueron, R.Somasundaram, and S.Reddy, EPJA (2022) 58:56. https://doi.org/10.1140/epja/s10050-022-00706-w "
-    write(22,*)
+    !write(22,*)"# SLY5_MM(GMSR) EOS. Reference paper: G.Grams, J.Margueron, R.Somasundaram, and S.Reddy, EPJA (2022) 58:56. https://doi.org/10.1140/epja/s10050-022-00706-w "
     write(22,*)"# Outer-Inner Crust Transition :"
     write(22,*)"# nB_inner =", nBVec(uMEosBeta%i_drip),"fm-3,"," rho =",uMEosBeta%eos2(2,uMEosBeta%i_drip),"MeV/fm3,"&
          & ," P =",uMEosBeta%eos2(3,uMEosBeta%i_drip),"MeV/fm3, " ," mu_cl_n =",uMEosBeta%eos2(1,uMEosBeta%i_drip),"MeV"
