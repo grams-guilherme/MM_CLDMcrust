@@ -10,33 +10,33 @@
   "mm_type": "MMNR",
   "models": {
     "LL1": {
-      "label": "LL1: Lsym = 44 MeV, Ksym = -58 MeV",
-      "Esat": -16.2, "nsat": 0.156, "Ksat": 256.0, "Qsat": 0.0, "Zsat": 0.0,
-      "Esym": 31.7, "Lsym": 44.0, "Ksym": -58.0, "Qsym": 0.0, "Zsym": 0.0,
+      "label": "LL1: Lsym = 44 MeV, Ksym = -108.5 MeV",
+      "Esat": -16.2, "nsat": 0.156, "Ksat": 256.0, "Qsat": -353.55, "Zsat": 2835.15,
+      "Esym": 31.7, "Lsym": 44.0, "Ksym": -108.5, "Qsym": 1384.15, "Zsym": 0.0,
       "ms": 1.0, "dm": 0.0,
       "Esym4": 0.0, "Lsym4": 0.0, "Ksym4": 0.0, "Qsym4": 0.0, "Zsym4": 0.0,
       "bsat": 6.9, "bsym": 0.0
     },
     "LL2": {
-      "label": "LL2: Lsym = 60 MeV, Ksym = -41 MeV",
-      "Esat": -16.2, "nsat": 0.156, "Ksat": 256.0, "Qsat": 0.0, "Zsat": 0.0,
-      "Esym": 31.7, "Lsym": 60.0, "Ksym": -41.0, "Qsym": 0.0, "Zsym": 0.0,
+      "label": "LL2: Lsym = 60 MeV, Ksym = -129.52 MeV",
+      "Esat": -16.2, "nsat": 0.156, "Ksat": 256.0, "Qsat": -353.55, "Zsat": 2835.15,
+      "Esym": 31.7, "Lsym": 60.0, "Ksym": -129.52, "Qsym": 777.84, "Zsym": 0.0,
       "ms": 1.0, "dm": 0.0,
       "Esym4": 0.0, "Lsym4": 0.0, "Ksym4": 0.0, "Qsym4": 0.0, "Zsym4": 0.0,
       "bsat": 6.9, "bsym": 0.0
     },
     "LL3": {
-      "label": "LL3: Lsym = 76 MeV, Ksym = -12 MeV",
-      "Esat": -16.2, "nsat": 0.156, "Ksat": 256.0, "Qsat": 0.0, "Zsat": 0.0,
-      "Esym": 31.7, "Lsym": 76.0, "Ksym": -12.0, "Qsym": 0.0, "Zsym": 0.0,
+      "label": "LL3: Lsym = 76 MeV, Ksym = -84.86 MeV",
+      "Esat": -16.2, "nsat": 0.156, "Ksat": 256.0, "Qsat": -353.55, "Zsat": 2835.15,
+      "Esym": 31.7, "Lsym": 76.0, "Ksym": -84.86, "Qsym": 139.81, "Zsym": 0.0,
       "ms": 1.0, "dm": 0.0,
       "Esym4": 0.0, "Lsym4": 0.0, "Ksym4": 0.0, "Qsym4": 0.0, "Zsym4": 0.0,
       "bsat": 6.9, "bsym": 0.0
     },
     "LL4": {
-      "label": "LL4: Lsym = 92 MeV, Ksym = +33 MeV",
-      "Esat": -16.2, "nsat": 0.156, "Ksat": 256.0, "Qsat": 0.0, "Zsat": 0.0,
-      "Esym": 31.7, "Lsym": 92.0, "Ksym": 33.0, "Qsym": 0.0, "Zsym": 0.0,
+      "label": "LL4: Lsym = 92 MeV, Ksym = -26.82 MeV",
+      "Esat": -16.2, "nsat": 0.156, "Ksat": 256.0, "Qsat": -353.55, "Zsat": 2835.15,
+      "Esym": 31.7, "Lsym": 92.0, "Ksym": -26.82, "Qsym": 79.71, "Zsym": 0.0,
       "ms": 1.0, "dm": 0.0,
       "Esym4": 0.0, "Lsym4": 0.0, "Ksym4": 0.0, "Qsym4": 0.0, "Zsym4": 0.0,
       "bsat": 6.9, "bsym": 0.0
